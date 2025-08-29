@@ -1,0 +1,71 @@
+
+#cabecera {
+    display: grid;
+    grid-template-columns: 20% 80%;
+    justify-items: center;
+    text-align: center;
+    padding: 10px;
+    border-bottom: 3px solid #000;
+}
+
+#cabecera h1 {
+    font-size: 2em;
+    color: #0000ff;
+    margin: 0.5em 0;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+
+#pie {
+    display: grid;
+    text-align: center;
+    background-color: #f8a9a9;
+    padding: 15px;
+    border-top: 3px solid #000;
+}
+
+/* Clase general para el texto */
+.fuente {
+    color: #3b074b;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    margin: 10px;
+}
+
+/*Clase general para los logos de los lenguajes*/
+.logoLenguaje {
+    margin: 10px auto;
+    max-width: 100px;
+    height: auto;
+}
+
+
+/* Caja genérica para cada lenguaje */
+.cajaLenguaje {
+    border-radius: 5%;
+    width: 95%;
+    height: 95%;
+    border: 2px solid;
+}
+
+/* Variantes de color usando clases */
+.rosa {
+    text-align: right;
+    background-color: #dc2693;
+}
+
+.verde {
+    background-color: #44df5c;
+    text-align: center;
+}
+
+.azul {
+    background-color: #83cce5;
+    text-align: left;
+}
+
+/* Grid general */
+.grid-container {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 7px;
+
+}
